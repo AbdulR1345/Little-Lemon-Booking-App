@@ -2,7 +2,7 @@ import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { fetchAPI, submitAPI } from "../api";
 
-function BookingForm() {
+function BookingForm({ availableTimes, dispatch }) {
   const navigate = useNavigate();
 
   const today = new Date().toISOString().split("T")[0];
@@ -15,8 +15,6 @@ function BookingForm() {
   });
 
   const [errors, setErrors] = useState({});
-
-  const [availableTimes, setAvailableTimes] = useState(fetchAPI(today));
 
   function validate() {
     let newErrors = {};
@@ -49,7 +47,7 @@ function BookingForm() {
     });
 
     if (name === "date") {
-      setAvailableTimes(fetchAPI(value));
+      dispatch({ type: "UPDATE_TIMES", date: value });
     }
   }
 
