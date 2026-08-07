@@ -1,0 +1,160 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial,Helvetica,sans-serif;
+    background:#f4f4f4;
+}
+
+.header {
+  background: #495e57;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.nav {
+  background: #f4ce14;
+  padding: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.nav a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.hero h2 {
+  font-size: 42px;
+  color: #495e57;
+}
+
+.hero h3 {
+  color: #f4ce14;
+  margin: 10px 0;
+}
+
+.hero p {
+  max-width: 500px;
+  margin: 20px auto;
+}
+
+.hero button {
+  background: #f4ce14;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.footer {
+  margin-top: 80px;
+  background: #495e57;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.booking-container {
+  max-width: 500px;
+  margin: 50px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,.15);
+}
+
+.booking-container h2{
+  text-align:center;
+  margin-bottom:20px;
+  color:#495E57;
+}
+
+.booking-form{
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+
+.booking-form label{
+  font-weight:bold;
+}
+
+.booking-form input,
+.booking-form select{
+  padding:12px;
+  border-radius:8px;
+  border:1px solid #ccc;
+}
+
+.booking-form button{
+  margin-top:10px;
+  padding:15px;
+  background:#F4CE14;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+  font-size:18px;
+  font-weight:bold;
+}
+
+.booking-form button:hover{
+  background:#e6bf00;
+}
+
+.confirmation{
+  text-align:center;
+  padding:80px 20px;
+}
+
+.confirmation h1{
+  color:#495E57;
+  margin-bottom:20px;
+}
+
+.confirmation p{
+  font-size:20px;
+}
+
+.error{
+    color:red;
+    font-size:14px;
+    margin-top:-10px;
+}
+
+@media (max-width:768px){
+
+.hero h2{
+    font-size:36px;
+}
+
+.booking-container{
+    width:90%;
+}
+
+.nav{
+    flex-direction:column;
+    align-items:center;
+}
+
+.hero button{
+    width:100%;
+}
+
+.booking-form button{
+    width:100%;
+}
+
+}
